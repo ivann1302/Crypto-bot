@@ -3,7 +3,6 @@
 Бот для получения цен криптовалют через Telegram
 
 Bot username: @Crpto_tst_bot
-Token: 8261302601:AAEaySILKXYiWCbcuJa5LYfDL5LW1bvwFy4
 
 ##  Как запустить
 
